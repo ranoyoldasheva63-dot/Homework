@@ -4,10 +4,6 @@
 # calucate = k**n
 # print(calucate)
 
-# a = 4 
-# b = a + 9 / 3 
-# c = a + b / a - 4 * b + 8
-# print(c)
 
 
 #Assignments operation
@@ -79,3 +75,24 @@
 # katta = lola *2 > summa 
 # print(katta)
 
+
+
+# sanoq = 0
+# def greet():
+    # global sanoq
+    # if sanoq < 10:
+#         print("Hello World!")
+#         sanoq += 1
+#         great()
+# greet()
+
+
+
+def sumNum(n):
+
+    if n > 0:
+        return  n % 10sumNum(n //10)
+
+        return 0
+
+print(sumNum(78))
